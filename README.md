@@ -4,7 +4,7 @@ Data Science Virtual Internship Program by British Airways through Forage!
 
 ## Highlight
 A project with an opportunity to step into the shoes of a British Airways Data Scientist and complete tasks that replicate everyday work accomplished by the British Airways Data Science team. 
-The project consists of 2 tasks that involve analyzing the scraped customer review data and building predictive models to predict customer buying behavior.
+The project consists of 2 tasks that involve data modeling lounge eligibility and building predictive models to predict customer buying behavior.
 
 
 ## Task 1: Modeling lounge eligibility at Heathrow Terminal 3
